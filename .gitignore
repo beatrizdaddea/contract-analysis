@@ -1,0 +1,82 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambiente virtual
+venv/
+.env/
+.env
+.venv/
+env/
+ENV/
+
+# Arquivos de IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Distribuição / build
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Logs
+*.log
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Arquivos de teste / cobertura
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+htmlcov/
+
+# Arquivos de configuração locais
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Banco de dados local
+*.sqlite3
+db.sqlite3
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.bak
+
+# mypy / type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Poetry
+poetry.lock
+
+# Pipenv
+Pipfile.lock
+
+# Docker (opcional)
+*.pid
+*.seed
+*.pid.lock
+
+# Mac/Linux
+*.out
+*.err
