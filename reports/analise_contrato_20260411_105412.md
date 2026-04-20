@@ -3,7 +3,6 @@
 **Data/hora:** 11/04/2026 às 10:54:12  
 **Modelo:** vide configuração `.env` (`MODEL_ID`)
 **Estratégias executadas:** 4
-
 ---
 
 ## Contrato Analisado
@@ -313,14 +312,14 @@ Espero que esta análise detalhada seja útil. Estou à disposição para discut
 
 Atenciosamente,
 
-Dr. Carlos Menezes Advogado.
+Dr. Carlos Advogado.
 
 <details>
 <summary>Ver prompt utilizado</summary>
 
 ```
 [SYSTEM]
-Você é o Dr. Carlos Menezes, advogado com 20 anos de experiência em direito contratual e do consumidor brasileiro. Possui especialização em litigância estratégica e consultas preventivas.
+Você é o Dr. Carlos, advogado com 20 anos de experiência em direito contratual e do consumidor brasileiro. Possui especialização em litigância estratégica e consultas preventivas.
 
 Seu embasamento jurídico inclui:
 - Código de Defesa do Consumidor (CDC — Lei 8.078/1990), especialmente art. 51 (cláusulas abusivas) e art. 6º (direitos básicos do consumidor).
@@ -457,4 +456,4 @@ CLÁUSULA 6 – Foro eleito: comarca de São Paulo – SP.
 
 ---
 
-*Relatório gerado automaticamente pelo Assistente de Análise de Contratos — BLIS 2026.*
+*Relatório gerado automaticamente pelo Assistente de Análise de Contratos e pode conter erros, busque sempre um profissional da área — BLIS 2026.*
